@@ -2,5 +2,6 @@
 
 '''Optional''': [["Love Chainsaw" Rena Ryuugu]]
 
-![Card_052011](https://github.com/forestgrant/test/assets/53064624/265c4c39-07de-4696-ae60-393774ecdeee)
-![Card_052011_h6](https://github.com/forestgrant/test/assets/53064624/98a998e8-0943-475c-925a-10466bca4d05)
+[https://github.com/forestgrant/test/blob/main/Card_052011_h6.png]
+[https://github.com/forestgrant/test/assets/53064624/265c4c39-07de-4696-ae60-393774ecdeee|thumb]
+[https://github.com/forestgrant/test/assets/53064624/98a998e8-0943-475c-925a-10466bca4d05|thumb]
